@@ -12,6 +12,7 @@
         <section class="content">
 
             <div class="container">
+                <a class="link-button" href="/tools/running-calculator/">Running Pace Calculator</a>
                 <p>I ran mid distance in track and cross country in high school. Afterward I ran off and on until 2022 when I started training for a marathon. Since then I've focused on longer distance races.</p>
                 <h2>Personal Records</h2>
                 <div class="running-stats">
@@ -56,7 +57,7 @@
                 </div>
                 <div class="running-records">
                     
-                    <table class="records-table">
+                    <table class="records-table" id="races-table">
                         <thead>
                             <tr>
                                 <th>Distance</th>
@@ -67,6 +68,13 @@
                             </tr>
                         </thead>
                         <tbody>
+							<tr>
+                                <td>5k</td>
+                                <td>Boise, ID</td>
+                                <td>Boise Turkey Day</td>
+                                <td>0:19:38</td>
+                                <td>2026</td>
+                            </tr>
                             <tr>
                                 <td>Marathon</td>
                                 <td>Billings, MT</td>
@@ -182,7 +190,44 @@
                         </tbody>
                     </table>
                 </div>
-                <p>I also built a handy <a href="/tools/running-calculator/">running pace calculator</a>.</p>
+
+                <h2>Running Stats</h2>
+                <div class="running-records">
+                    <table class="records-table">
+                        <thead>
+                            <tr>
+                                <th>Year</th>
+                                <th>Runs</th>
+                                <th>Distance (Miles)</th>
+                                <th>Time (Hours)</th>
+                                <th>Elevation Gain (Feet)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>2026</td>
+                                <td>221</td>
+                                <td>1358</td>
+                                <td>192</td>
+                                <td>33,196</td>
+                            </tr>
+                            <tr>
+                                <td>2025</td>
+                                <td>174</td>
+                                <td>871</td>
+                                <td>129</td>
+                                <td>33,952</td>
+                            </tr>
+                            <tr>
+                                <td>2024</td>
+                                <td>177</td>
+                                <td>1055</td>
+                                <td>157</td>
+                                <td>18,231</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
             </div>
         </section>
     </main>
@@ -191,7 +236,7 @@
     <script>
         document.addEventListener('DOMContentLoaded', function() {
             const eventsCount = document.getElementById('events-count');
-            const raceRows = document.querySelectorAll('.records-table tbody tr');
+            const raceRows = document.querySelectorAll('#races-table tbody tr');
             if (eventsCount) {
                 eventsCount.textContent = raceRows.length;
             }
